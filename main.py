@@ -1,10 +1,10 @@
-"""Bribed With Cheese.
+"""Bribed: Two Cheese Cubes, Zero Regrets.
 
-A wordless frame: the guard dog, in its vest and badge, has taken a
-single cheese cube as payment and is escorting the raccoon it was meant
-to stop straight to the open bacon drawer, paw raised like a tour guide.
-No captions anywhere; the bribe in his mouth, the proud grin and the
-wagging tail confess for him, and they do, immediately.
+One contrast gag, wordless: the guard dog in its vest and badge, cheese
+cube in mouth as payment, escorting the raccoon it was meant to stop
+straight to the open bacon drawer, paw raised like a tour guide. The
+badge says security, the grin says accomplice, and the wagging tail
+confesses for him immediately.
 """
 
 import os
